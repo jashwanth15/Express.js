@@ -1,0 +1,141 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+}
+
+/* Main Container */
+
+.container{
+
+    width:800px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+
+h1{
+
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* Form */
+
+form{
+
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+/* Input */
+
+input{
+
+    flex:1;
+    padding:10px;
+    font-size:16px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+/* Add / Update Button */
+
+form button{
+
+    background:green;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+form button:hover{
+
+    background:darkgreen;
+}
+
+/* Table */
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+}
+
+/* Table Header */
+
+table th{
+
+    background:#1976d2;
+    color:white;
+    padding:12px;
+}
+
+/* Table Data */
+
+table td{
+
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+/* Alternate Row Color */
+
+tbody tr:nth-child(even){
+
+    background:#f9f9f9;
+}
+
+/* Edit Button */
+
+.edit-btn{
+
+    background:orange;
+    color:white;
+    border:none;
+    padding:7px 12px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.edit-btn:hover{
+
+    background:darkorange;
+}
+
+/* Delete Button */
+
+.delete-btn{
+
+    background:red;
+    color:white;
+    border:none;
+    padding:7px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+
+    background:darkred;
+}

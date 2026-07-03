@@ -1,0 +1,64 @@
+{
+  "students": [
+    {
+      "name": "Jash",
+      "course": "Html",
+      "id": "1"
+    },
+    {
+      "name": "Priya",
+      "course": "NodeJS",
+      "id": "2"
+    },
+    {
+      "id": "   ",
+      "name": "CCCCC",
+      "course": "Python"
+    },
+    {
+      "name": "DDDDD",
+      "course": "Data Structure",
+      "id": "3zJDJfhrpgo"
+    },
+    {
+      "name": "EEEEE",
+      "course": "SPM",
+      "id": "GPqhze2lcGk"
+    },
+    {
+      "name": "FFFFF",
+      "course": "DS",
+      "id": "rIUTcRo_gpo"
+    },
+    {
+      "id": "PgXcfyjUko8"
+    },
+    {
+      "id": "gOwZaIx3GlA"
+    },
+    {
+      "id": "u40t7f-k9Sk"
+    },
+    {
+      "name": "Jash",
+      "course": "Html",
+      "id": "__S4cc3_Ucc"
+    },
+    {
+      "name": "Rahul",
+      "course": "React",
+      "id": "dAT9a2vTLKI"
+    },
+    {
+      "name": "Priya",
+      "course": "NodeJS",
+      "id": "5cB4g82AXuY"
+    },
+    {
+      "name": "Jash",
+      "course": "Html",
+      "id": "pyIuXPDB0UI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
